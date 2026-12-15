@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalogo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Catalogo</h1>
+  <form id="acquisto" hidden>
+    <table>
+      <thead>
+        <tr><th>Oggetto</th><th>Prezzo</th><th>Disponibili</th><th>Acquisto</th></tr>
+      </thead>
+      <tbody id="catalogo"></tbody>
+    </table>
+    <p>Totale: <strong id="totale"></strong></p>
+    <h2>Dati cliente</h2>
+    <label for="nome">Nome</label>
+    <input id="nome" autocomplete="given-name" maxlength="30" required>
+    <label for="cognome">Cognome</label>
+    <input id="cognome" autocomplete="family-name" maxlength="30" required>
+    <label for="email">Email</label>
+    <input id="email" type="email" autocomplete="email" required>
+    <label for="telefono">Cellulare</label>
+    <input id="telefono" type="tel" autocomplete="tel" placeholder="333 1234567" required>
+    <button>Acquista</button>
+  </form>
+  <p id="messaggio" role="status"></p>
+  <a href="inserimento.html">Inserisci un oggetto</a>
+  <p><a id="ultimo" href="scontrino.html" hidden>Ultimo scontrino</a></p>
+  <script src="negozio.js"></script>
+  <script src="pubblicazione.js"></script>
+</body>
+</html>

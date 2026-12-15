@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scontrino</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="scontrino">
+    <h1>Scontrino</h1>
+    <p id="messaggio">Nessun acquisto effettuato.</p>
+    <div id="dettagli" hidden>
+      <p id="data"></p>
+      <p><span id="cliente"></span><br><span id="email"></span><br><span id="telefono"></span></p>
+      <table>
+        <thead>
+          <tr><th>Oggetto</th><th>Qtà</th><th>Prezzo</th><th>Importo</th></tr>
+        </thead>
+        <tbody id="articoli"></tbody>
+      </table>
+      <p>Totale: <strong id="totale"></strong></p>
+    </div>
+  </main>
+  <button id="stampa" hidden>Stampa</button>
+  <p><a href="pubblicazione.html">Torna al catalogo</a></p>
+  <script src="https://cdn.jsdelivr.net/npm/print-js@1.6.0/dist/print.min.js"></script>
+  <script src="negozio.js"></script>
+  <script src="scontrino.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+body {
+  max-width: 520px;
+  margin: 12px;
+  overflow-wrap: anywhere;
+}
+
+h1, h2 {
+  font-size: 20px;
+  font-weight: normal;
+}
+
+label {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  max-width: 236px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+button {
+  margin-top: 8px;
+  padding: 4px 12px;
+}
+
+form button {
+  display: block;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 6px 3px;
+  border-bottom: 1px solid #ccc;
+  text-align: right;
+}
+
+th:first-child, td:first-child {
+  text-align: left;
+  width: 35%;
+}
+
+td input {
+  max-width: 72px;
+}
+
+@media (max-width: 420px) {
+  table {
+    font-size: 14px;
+    table-layout: fixed;
+  }
+
+  th:first-child, td:first-child {
+    width: 25%;
+  }
+}
+
+@media print {
+  button, body > p {
+    display: none;
+  }
+}

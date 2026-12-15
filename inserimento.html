@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inserimento oggetti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Inserimento oggetto</h1>
+  <form id="inserimento">
+    <label for="nome">Nome oggetto</label>
+    <input id="nome" maxlength="40" required autofocus>
+    <label for="prezzo">Prezzo (€)</label>
+    <input id="prezzo" inputmode="decimal" placeholder="12,50" required>
+    <label for="quantita">Quantità</label>
+    <input id="quantita" type="number" min="1" max="99999" required>
+    <button>Inserisci</button>
+  </form>
+  <p id="messaggio" role="status"></p>
+  <a href="pubblicazione.html">Vai al catalogo</a>
+  <script src="inserimento.js"></script>
+</body>
+</html>
